@@ -242,18 +242,16 @@ Thank you to everyone who has opened an issue, sent a pull request or reported a
 codegrowth measuring itself, refreshed by its own GitHub Action:
 
 <!-- codegrowth:start -->
-**Code size:** 9.9k lines (+97% since v0.1.0) · source 4.1k · tests 3.3k
-> ⚠️ Tests grew +167% since v0.1.0 while source grew +48%. Look for duplicated or oversized tests.
+**Code size:** 10k lines (+1426% since first commit) · source 4.3k · tests 3.4k
 
 ![Code size over time by category](.codegrowth/growth-light.svg#gh-light-mode-only)![Code size over time by category](.codegrowth/growth-dark.svg#gh-dark-mode-only)
 
-| Release | Source | Tests | Docs | Total |
+| When | Source | Tests | Docs | Total |
 |:--|--:|--:|--:|--:|
-| v0.2.1 | 3.1k | 1.5k | 1.1k | 6.4k (+17%) |
-| v0.2.2 | 3.2k | 1.6k | 1.3k | 6.7k (+5.7%) |
-| v0.3.0 | 3.6k | 2.2k | 1.4k | 8k (+18%) |
-| v0.4.0 | 4k | 3.2k | 1.5k | 9.6k (+20%) |
-| HEAD | 4.1k | 3.3k | 1.6k | 9.9k (+3.7%) |
+| first commit | 0 | 0 | 674 | 674 |
+| 2 weeks ago | 3.9k | 2.9k | 1.4k | 9k (+1242%) |
+| 1 week ago | 4.1k | 3.3k | 1.6k | 9.9k (+9.5%) |
+| now | 4.3k | 3.4k | 1.6k | 10k (+3.8%) |
 <!-- codegrowth:end -->
 
 ## License
